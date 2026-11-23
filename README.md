@@ -25,6 +25,20 @@
 
 ---
 
+## English
+
+Keyboard layout for the **new Uzbek Latin alphabet** letters **ş ç ö ğ** on Linux. Standard US layout plus the right Alt key (AltGr): AltGr + S/C/O/G = ş/ç/ö/ğ (add Shift for capitals), AltGr + ` = ʼ. No background program runs. Unofficial, free and open source; a temporary solution until an official package is released.
+
+**Install (Ubuntu, Debian, Mint, Pop!_OS):** download the `.deb` from [Releases](https://github.com/nazmiddin255/yangi-uzbek-harflari-linux/releases/latest), run `sudo apt install ./yangi-uzbek-harflari.deb`, log out and back in, open **Yangi o'zbek harflari** from the app menu, then switch layouts with `Super + Space`.
+
+**Other distros (Fedora, Arch...):** download the `.tar.gz`, then `tar xzf yangi-uzbek-harflari-linux.tar.gz && cd yangi-uzbek-harflari-linux && sudo sh install.sh`.
+
+**Uninstall:** `sudo apt remove yangi-uzbek-harflari` or `sudo sh uninstall.sh`.
+
+*(O'zbekcha matn quyida / Uzbek text below)*
+
+---
+
 > [!WARNING]
 > **Vaqtinçalik yeçim.** Bu şaxsiy, bepul va oçiq kodli loyiha. Rasmiy paket çiqqunça
 > foydalanib turiş uçun qilingan. Kafolat berilmaydi (MIT litsenziyasi).
